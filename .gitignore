@@ -7,8 +7,7 @@ __pycache__/
 dist/
 build/
 
-# Generated database (run the script to produce it)
-*.db
+# SQLite WAL/SHM temp files (the .db itself is tracked)
 *.db-shm
 *.db-wal
 
